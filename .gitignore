@@ -1,0 +1,20 @@
+# Never commit operational state or anything sensitive
+.claude/pending-verification.md
+.claude/resume-pending.md
+.claude/resume.lock
+scripts/auto-resume/resume.log
+
+# Context, projects, and memory hold real data; excluded from this public version
+context/
+projects/
+prospects/
+retros/
+decisions/
+archives/
+memory/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.pyc
+__pycache__/
